@@ -3,7 +3,7 @@
 * Utilisation des APIs Slash Commands
 * https://api.slack.com/slash-commands
 
-## Authentification
+## Authentification des utilisateurs via Slack
 
 * Utilisation de Grant ?
 * https://github.com/simov/grant#grant
