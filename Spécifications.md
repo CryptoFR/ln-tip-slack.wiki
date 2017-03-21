@@ -10,4 +10,6 @@
 
 ## Base de données
 
-* Solution simple type fichier pour le moment ?
+* Utilisation de TingoDB, BD fichiers avec une API compatible avec MongoDB pour évolutions futures
+* https://github.com/sergeyksv/tingodb
+* https://docs.mongodb.com/manual/tutorial/perform-two-phase-commits/
